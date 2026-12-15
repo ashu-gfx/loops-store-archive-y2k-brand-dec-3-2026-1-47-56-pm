@@ -1,0 +1,6 @@
+{
+  "name": "loops.store — Archive Y2K Brand",
+  "description": "Interactive 3D virtual showroom for loops®, a curated Y2K archive fashion store featuring rare re-worn pieces and weekly drops.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
